@@ -34,7 +34,7 @@ Estos son los siguientes repositorios que componen todo el proyecto.
 #### La base de datos está alojada en Oracle Cloud.
 
 
-## 📡 API Reference
+## 📡 Backend Enddpoints
 
 #### Endpoint para Cuentas Anuales (Retorna solo el id de la cuenta)
 ```bash
@@ -50,6 +50,25 @@ curl -X GET http://localhost:8081/backend/api/interest
 ```bash
 curl -X GET http://localhost:8081/backend/api/transaction
 ```
+
+## 🔀 API Getaway Enddpoints
+
+#### Endpoint para Cuentas Anuales
+```bash
+curl -X GET http://localhost:8082/api/accounts
+```
+
+#### Endpoint para Intereses
+```bash
+curl -X GET http://localhost:8082/api/interests
+```
+
+#### Endpoint Transacciones
+```bash
+curl -X GET http://localhost:8082/api/transactions
+```
+
+
 
 
 ## 🔗 Link
