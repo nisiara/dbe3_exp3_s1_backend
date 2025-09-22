@@ -1,20 +1,21 @@
-# Desarrollo Backend 3 | Exp2-S2
+# Desarrollo Backend 3 | Exp3-S1
 
 
 ## Objetivo del proyecto
 
-En este proyecto de la semana 2 de la experiencia 2 implementa un Backend for Frontend (BFF) con Spring Boot.
+En este proyecto de la semana 1 de la experiencia 3 busca implementar las herramientas para el desarrollo de proyectos
+en la nube con Spring Cloud en microservicios
 
 
-Este repositorio en particular representa el Backend principal al cual se conectará el BFF.
+Estos son los siguientes repositorios que componen todo el proyecto.
 
 
-## 🧩 BBFs
-[BFF Desktop](https://github.com/nisiara/dbe3_exp2_s2_bff_desktop.git)
+## 🧩 Proyectos
+[Config Server](https://github.com/nisiara/dbe3_exp3_s1_config-server.git)
 
-[BFF Mobile](https://github.com/nisiara/dbe3_exp2_s2_bff_mobile.git)
+[Eureka Server](https://github.com/nisiara/dbe3_exp3_s1_eureka-server.git)
 
-[BFF ATM](https://github.com/nisiara/dbe3_exp2_s2_bff_atm.git)
+[API Getaway](https://github.com/nisiara/dbe3_exp3_s1_api-getaway.git)
 
 ## 🛠️ Requisitos
 - Java 21
@@ -24,31 +25,32 @@ Este repositorio en particular representa el Backend principal al cual se conect
   - Spring Data JPA
   - Oracle Driver
   - Spring Boot Dev Tools
+  - Eureka Client
   - Lomkok
 
 
 ## 💾 Base de datos
 
-#### La base de datos es de Oracle Cloud.
+#### La base de datos está alojada en Oracle Cloud.
 
 
 ## 📡 API Reference
 
 #### Endpoint para Cuentas Anuales (Retorna solo el id de la cuenta)
 ```bash
-curl -X GET http://localhost:8080/backend/api/annual-account
+curl -X GET http://localhost:8081/backend/api/annual-account
 ```
 
 #### Endpoint para Intereses
 ```bash
-curl -X GET http://localhost:8080/backend/api/interest
+curl -X GET http://localhost:8081/backend/api/interest
 ```
 
 #### Endpoint Transacciones
 ```bash
-curl -X GET http://localhost:8080/backend/api/transaction
+curl -X GET http://localhost:8081/backend/api/transaction
 ```
 
 
 ## 🔗 Link
-[![Github](https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nisiara/dbe3_exp2_s2_backend.git)
+[![Github](https://img.shields.io/badge/github-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nisiara/dbe3_exp3_s1_backend.git)
